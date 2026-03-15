@@ -1,5 +1,3 @@
-# 트러블슈팅
-
 ## 1) `auth.jwt.secret must not be blank`
 
 원인:
