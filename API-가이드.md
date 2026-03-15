@@ -1,5 +1,3 @@
-# API 가이드
-
 컨트롤러 구현:
 - `starter/src/main/java/com/auth/config/controller/AuthController.java`
 
