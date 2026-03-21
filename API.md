@@ -1,7 +1,9 @@
-# API 가이드
+## 개요
+> Auth Module이 제공하는 HTTP API입니다.
 
-이 문서는 `Auth Module`이 제공하는 HTTP API를 정리합니다.
-현재 코드 기준으로 HTTP 엔드포인트는 `starter` 모듈이 제공하며, `contract`, `core`, `spi`, `common` 모듈은 HTTP API를 직접 노출하지 않습니다.
+#
+
+HTTP 엔드포인트는 [starter](https://github.com/jho951/Auth-module/tree/main/starter)에서 제공하고, [contract](https://github.com/jho951/Auth-module/tree/main/contract), [core](https://github.com/jho951/Auth-module/tree/main/core), [spi](https://github.com/jho951/Auth-module/tree/main/spi), [common](https://github.com/jho951/Auth-module/tree/main/common)는 HTTP API를 직접 노출하지 않습니다.
 
 ## Starter API
 
